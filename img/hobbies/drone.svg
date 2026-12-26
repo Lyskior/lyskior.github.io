@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+  <circle cx="120" cy="90" r="72" stroke="#9a7947" stroke-width="1.5"/>
+  <circle cx="120" cy="90" r="64" stroke="#9a7947" stroke-width=".7" stroke-dasharray="2 5"/>
+  <g stroke="#263b32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m120 90-49-37m49 37 49-37m-49 37-49 37m49-37 49 37" stroke-width="4"/>
+    <path d="m102 78 18-10 18 10v24l-18 10-18-10z" stroke-width="2.5"/>
+    <path d="M111 89h18m-9-9v20" stroke-width="1.5"/>
+    <circle cx="64" cy="49" r="15" stroke-width="2"/>
+    <circle cx="176" cy="49" r="15" stroke-width="2"/>
+    <circle cx="64" cy="131" r="15" stroke-width="2"/>
+    <circle cx="176" cy="131" r="15" stroke-width="2"/>
+    <circle cx="64" cy="49" r="5" stroke-width="1.5"/>
+    <circle cx="176" cy="49" r="5" stroke-width="1.5"/>
+    <circle cx="64" cy="131" r="5" stroke-width="1.5"/>
+    <circle cx="176" cy="131" r="5" stroke-width="1.5"/>
+    <path d="M106 116v8l14 10 14-10v-8" stroke-width="1.5"/>
+    <circle cx="120" cy="135" r="6" stroke="#9a7947" stroke-width="2"/>
+  </g>
+  <path d="M120 11v9m0 140v9M41 90h9m140 0h9" stroke="#9a7947" stroke-width="1.5"/>
+</svg>

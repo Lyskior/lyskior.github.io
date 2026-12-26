@@ -175,3 +175,177 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 977px) {
+  .nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+    font-size: 1rem;
+  }
+
+  .nav-link {
+    color: var(--victorian-ink);
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    position: absolute;
+  }
+
+  .header-nav {
+    height: auto;
+    min-height: 0;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  .nav-list {
+    column-gap: 14px;
+    row-gap: 4px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 950px) {
+  .mindmap-center {
+    border-radius: 4px;
+  }
+}
+
+@media (max-width: 950px) {
+  .hobby-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .hobby-card,
+  .hobby-card:nth-last-child(2),
+  .hobby-card:last-child {
+    grid-column: auto;
+  }
+
+  .hobby-collection-heading {
+    align-items: flex-end;
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .projects.hobbies-page {
+    padding-top: 108px;
+    padding-bottom: 36px;
+  }
+
+  .hobby-card-illustration {
+    min-height: 112px;
+  }
+
+  .hobby-card-illustration img {
+    height: 100px;
+  }
+
+  .hobby-detail-dialog {
+    width: calc(100vw - 28px);
+    max-height: calc(100dvh - 28px);
+    padding: 12px;
+  }
+
+  .hobby-detail-panel,
+  .hobby-detail-panel.is-visible {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  .hobby-detail-media {
+    order: -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .hobby-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .hobby-card-illustration {
+    min-height: 82px;
+    margin-bottom: 7px;
+  }
+
+  .hobby-card {
+    padding: 8px;
+  }
+
+  .hobby-card::before {
+    inset: 5px;
+  }
+
+  .hobby-card-illustration img {
+    height: 72px;
+  }
+
+  .hobby-card-title {
+    font-size: 1.2rem;
+  }
+
+  .hobby-card-subtitle {
+    font-size: 0.68rem;
+  }
+
+  .hobby-card-action {
+    gap: 5px;
+    margin-top: 7px;
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+  }
+
+  .hobby-collection-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .hobby-collection-heading .section-subtitle {
+    font-size: 1.55rem;
+  }
+
+  .hobby-collection-tip {
+    font-size: 0.8rem;
+  }
+
+  .projects.hobbies-page {
+    padding-top: 104px;
+  }
+
+  .hobby-detail-dialog {
+    padding: 8px;
+  }
+
+  .hobby-detail-panel,
+  .hobby-detail-panel.is-visible {
+    gap: 12px;
+    padding: 16px 12px;
+  }
+
+  .hobby-detail-panel h2 {
+    font-size: 1.7rem;
+  }
+
+  .hobby-detail-panel p {
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  .hobby-detail-media img {
+    height: 190px;
+  }
+
+  .hobby-common-thread {
+    margin-top: 24px;
+    padding-top: 18px;
+  }
+}

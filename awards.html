@@ -7,8 +7,8 @@
   <title>Awards & Recognition</title>
 
   <!-- Main stylesheets -->
-  <link rel="stylesheet" href="css/main.css" />
-  <link rel="stylesheet" href="css/media.css" />
+  <link rel="stylesheet" href="css/main.css?v=3" />
+  <link rel="stylesheet" href="css/media.css?v=2" />
 
   <!-- AOS animations -->
   <link
@@ -42,23 +42,24 @@
 
     .awards-page .evidence-card {
       background: linear-gradient(
-        180deg,
-        rgba(255,255,255,0.96),
-        rgba(248,239,232,0.94)
+        145deg,
+        rgba(255,252,242,0.98),
+        rgba(239,231,212,0.96)
       );
-      border: 1px solid rgba(31,43,47,0.08);
+      border: 1px solid var(--victorian-border);
       border-left: 4px solid var(--secondary-accent);
-      border-radius: 18px;
-      padding: 24px 22px;
-      min-height: 190px;
-      box-shadow: 0 14px 30px rgba(31,43,47,0.09);
+      border-radius: 4px;
+      padding: 78px 22px 24px;
+      min-height: 240px;
+      box-shadow: 0 10px 26px var(--shadow-soft);
       transition: transform 0.25s ease,
                   box-shadow 0.25s ease;
     }
 
     .awards-page .evidence-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 38px rgba(31,43,47,0.16);
+      transform: translateY(-4px);
+      border-color: var(--secondary-accent);
+      box-shadow: 0 15px 32px var(--shadow-strong);
     }
 
     .awards-page .evidence-card h4 {
@@ -66,7 +67,8 @@
       font-weight: 600;
       line-height: 1.4;
       margin-bottom: 14px;
-      color: #171d20;
+      color: var(--victorian-ink);
+      font-family: "Cormorant Garamond", Georgia, serif;
     }
 
     .awards-page .skill-list {
@@ -80,12 +82,12 @@
       font-size: 14px;
       line-height: 1.65;
       margin-bottom: 8px;
-      color: #2e3639;
+      color: var(--supportive-text-color);
     }
 
     .awards-page .skill-list strong {
       font-weight: 600;
-      color: #171d20;
+      color: var(--victorian-ink);
     }
 
     @media (max-width: 992px) {

@@ -1,25 +1,30 @@
 @import "./reset.css";
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap");
 
 :root {
-  --primary-bg-color: #e7d3c6;
-  --primary-accent: #171d20;
-  --secondary-accent: #d85f3a;
-  --tertiary-accent: #d9a97c;
-  --soft-accent: #b7d8d1;
+  --primary-bg-color: #eee5d4;
+  --primary-accent: #263b32;
+  --secondary-accent: #8a6b42;
+  --tertiary-accent: #bd9c61;
+  --soft-accent: #dfcfaa;
 
-  --main-text-color: #1a2023;
-  --supportive-text-color: #2e3639;
-  --gray-text-color: #4d575a;
+  --main-text-color: #29271f;
+  --supportive-text-color: #48473d;
+  --gray-text-color: #686456;
 
-  --white-color: #fffdfb;
-  --gray-color: #e9e2da;
-  --gray-color-2: #c4b8ad;
-  --gray-color-3: #e6dfd7;
-  --card-bg: rgba(255, 255, 255, 0.82);
+  --white-color: #fbf7eb;
+  --gray-color: #e5dcc8;
+  --gray-color-2: #b8aa8d;
+  --gray-color-3: #ded3bb;
+  --card-bg: rgba(251, 247, 235, 0.88);
 
-  --shadow-soft: rgba(31, 43, 47, 0.09);
-  --shadow-strong: rgba(31, 43, 47, 0.16);
+  --shadow-soft: rgba(45, 40, 29, 0.1);
+  --shadow-strong: rgba(45, 40, 29, 0.18);
+
+  --victorian-gold: #9a7947;
+  --victorian-paper: #f4eedf;
+  --victorian-ink: #263b32;
+  --victorian-border: rgba(154, 121, 71, 0.38);
 
   --color-preloader-bg: var(--white-color);
   --color-dots: #1a1a1a;
@@ -34,16 +39,14 @@ html {
 body {
   position: relative;
   color: var(--main-text-color);
-  font-family: "Poppins", sans-serif;
-  letter-spacing: -0.15px;
+  font-family: "Lora", Georgia, serif;
+  letter-spacing: 0;
+  line-height: 1.7;
   background:
-    radial-gradient(800px 500px at calc(15% + var(--mouse-shift-x, 0px)) calc(15% + var(--mouse-shift-y, 0px)), rgba(255, 255, 255, 0.58), transparent 55%),
-    radial-gradient(700px 550px at calc(85% - var(--mouse-shift-x, 0px)) calc(20% - var(--mouse-shift-y, 0px)), rgba(183, 216, 209, 0.62), transparent 60%),
-    radial-gradient(900px 650px at 50% calc(85% + var(--mouse-shift-y, 0px)), rgba(216, 95, 58, 0.18), transparent 60%),
-    linear-gradient(180deg, #f7f0ea 0%, #ead8cc 38%, #e4d4c8 100%);
-  background-size: 110% 110%, 110% 110%, 110% 110%, 100% 100%;
-  background-position: 0% 0%, 100% 0%, 50% 100%, center;
-  animation: backgroundShift 18s ease-in-out infinite alternate;
+    radial-gradient(ellipse at top, rgba(255, 255, 255, 0.72), transparent 68%),
+    repeating-linear-gradient(0deg, rgba(119, 96, 56, 0.025) 0, rgba(119, 96, 56, 0.025) 1px, transparent 1px, transparent 5px),
+    var(--victorian-paper);
+  background-attachment: fixed;
   opacity: 0;
   transition: opacity 0.45s ease-out;
 }
@@ -1923,5 +1926,976 @@ h5 {
   .mindmap-draggable:focus-visible,
   .mindmap-draggable.is-dragging {
     transform: none !important;
+  }
+}
+
+/* Victorian portfolio theme */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo,
+.nav-link,
+.btn {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--victorian-ink);
+  line-height: 1.2;
+}
+
+a:not(.btn):not(.icon-link) {
+  color: var(--victorian-ink);
+  text-decoration-color: var(--victorian-gold);
+  text-underline-offset: 0.2em;
+}
+
+a:not(.btn):not(.icon-link):hover {
+  color: var(--secondary-accent);
+}
+
+::selection {
+  color: var(--white-color);
+  background: var(--victorian-ink);
+}
+
+.header {
+  height: auto;
+  background: rgba(244, 238, 223, 0.94);
+  border-bottom: 1px solid rgba(154, 121, 71, 0.5);
+  box-shadow: 0 3px 14px rgba(45, 40, 29, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.header-nav {
+  min-height: 90px;
+}
+
+.header-sticky {
+  background: rgba(244, 238, 223, 0.97);
+  border-bottom: 1px solid rgba(154, 121, 71, 0.5);
+}
+
+.logo {
+  color: var(--victorian-ink);
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.nav-list {
+  gap: clamp(16px, 2.6vw, 42px);
+  font-size: 1.1rem;
+}
+
+.nav-link {
+  padding-bottom: 5px;
+  color: var(--victorian-ink);
+  letter-spacing: 0.04em;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--secondary-accent);
+}
+
+.nav-link.active {
+  text-decoration: none;
+  border-bottom: 1px solid var(--secondary-accent);
+}
+
+.hero-bg {
+  background:
+    linear-gradient(120deg, rgba(23, 39, 32, 0.9), rgba(32, 52, 43, 0.55)),
+    url("../img/hero/hero.png") center 30% / cover no-repeat;
+}
+
+.hero-bg::before {
+  inset: 24px;
+  width: auto;
+  height: auto;
+  border: 1px solid rgba(222, 193, 133, 0.7);
+  border-radius: 2px;
+  background: none;
+  box-shadow: inset 0 0 0 5px rgba(222, 193, 133, 0.12);
+  animation: none;
+  pointer-events: none;
+}
+
+.hero-bg::after {
+  content: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: var(--white-color);
+}
+
+.hero-greeting {
+  color: #e4c88f;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.2em;
+}
+
+.hero-heading {
+  color: var(--white-color);
+  font-size: clamp(4rem, 8vw, 7rem);
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.hero-heading-subtitle {
+  color: rgba(251, 247, 235, 0.9);
+  font-family: "Lora", Georgia, serif;
+}
+
+.icon-link {
+  color: var(--white-color);
+}
+
+.title {
+  position: relative;
+  margin-bottom: 42px;
+  color: var(--victorian-ink);
+  font-size: clamp(2.7rem, 5vw, 4rem);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 1px;
+  margin: 15px auto 0;
+  background: var(--victorian-gold);
+  box-shadow: 0 4px 0 rgba(154, 121, 71, 0.28);
+}
+
+.section-subtitle {
+  color: var(--victorian-ink);
+  font-size: clamp(1.8rem, 3vw, 2.25rem);
+  font-weight: 500;
+}
+
+.about,
+.projects {
+  border-top-color: rgba(154, 121, 71, 0.28);
+}
+
+.btn {
+  height: auto;
+  min-height: 48px;
+  padding: 10px 28px;
+  border: 1px solid var(--victorian-gold);
+  border-radius: 2px;
+  background: var(--victorian-ink);
+  box-shadow: 0 5px 14px rgba(45, 40, 29, 0.16);
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+}
+
+.btn:hover,
+.btn:focus {
+  border-color: var(--secondary-accent);
+  background: var(--secondary-accent);
+  box-shadow: 0 8px 20px rgba(45, 40, 29, 0.2);
+}
+
+.evidence-card,
+.pdf-link-card,
+.project-card,
+.project-details,
+.project-gallery-item,
+.skill-card,
+.hobby-detail-placeholder,
+.hobby-detail-panel {
+  border: 1px solid rgba(154, 121, 71, 0.38);
+  border-radius: 4px;
+  background: linear-gradient(145deg, rgba(255, 252, 242, 0.98), rgba(239, 231, 212, 0.96));
+  box-shadow: 0 10px 26px var(--shadow-soft);
+}
+
+.evidence-card {
+  border-left: 4px solid var(--secondary-accent);
+}
+
+.evidence-card::before,
+.skill-card::before,
+.project-card::before,
+.pdf-link-card::before {
+  background: linear-gradient(135deg, rgba(154, 121, 71, 0.2), rgba(223, 207, 170, 0.08));
+}
+
+.evidence-card:hover,
+.skill-card:hover,
+.project-card:hover {
+  border-color: var(--secondary-accent);
+  box-shadow: 0 15px 32px var(--shadow-strong);
+  transform: translateY(-4px);
+}
+
+.evidence-card h3,
+.evidence-card h4,
+.pdf-link-card h4,
+.skill-card h3,
+.project-card h4 {
+  color: var(--victorian-ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.evidence-card p,
+.skill-card p,
+.project-card p {
+  color: var(--supportive-text-color);
+}
+
+.skill-card {
+  border-top: 3px solid var(--tertiary-accent);
+}
+
+.skill-card h3 {
+  font-size: 1.5rem;
+}
+
+.awards-page .evidence-card {
+  background: linear-gradient(145deg, rgba(255, 252, 242, 0.98), rgba(239, 231, 212, 0.96));
+  border-color: rgba(154, 121, 71, 0.38);
+  border-left-color: var(--secondary-accent);
+  border-radius: 4px;
+}
+
+.awards-page .evidence-card h4 {
+  color: var(--victorian-ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+}
+
+.awards-page .skill-list li {
+  color: var(--supportive-text-color);
+}
+
+.awards-page .skill-list strong {
+  color: var(--victorian-ink);
+}
+
+.carousel-slide img,
+.video-card video,
+.video-card iframe,
+.hobby-detail-media img {
+  border: 1px solid rgba(154, 121, 71, 0.5);
+  border-radius: 2px;
+  box-shadow: 0 6px 18px rgba(45, 40, 29, 0.12);
+}
+
+.media-caption,
+.page-text,
+.about-descr {
+  color: var(--supportive-text-color);
+}
+
+.mindmap-viewport {
+  border-color: rgba(154, 121, 71, 0.45);
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(38, 59, 50, 0.1) 1px, transparent 0)
+    0 0 / 28px 28px,
+    var(--victorian-paper);
+}
+
+.mindmap-lines line {
+  stroke: var(--victorian-gold);
+}
+
+.mindmap-center,
+.mindmap-node,
+.hobby-detail-close {
+  border-color: rgba(154, 121, 71, 0.5);
+  border-radius: 4px;
+  background: var(--white-color);
+}
+
+.mindmap-center h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.mindmap-node h3 {
+  color: var(--victorian-ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.mindmap-mini {
+  border: 1px solid rgba(251, 247, 235, 0.7);
+  border-radius: 2px;
+  background: var(--victorian-ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1rem;
+}
+
+.hobby-detail-tags span {
+  border-color: rgba(154, 121, 71, 0.38);
+  border-radius: 2px;
+}
+
+.footer {
+  border-top: 2px solid var(--victorian-gold);
+  background: var(--victorian-ink);
+  color: var(--white-color);
+}
+
+@media (max-width: 977px) {
+  .nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+    font-size: 1rem;
+  }
+
+  .nav-link {
+    color: var(--victorian-ink);
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    position: absolute;
+  }
+
+  .header-nav {
+    min-height: 0;
+    height: auto;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  .nav-list {
+    column-gap: 14px;
+    row-gap: 4px;
+    font-size: 0.95rem;
+  }
+
+  .hero-bg::before {
+    inset: 12px;
+  }
+}
+
+.btn-white {
+  border-color: var(--victorian-gold);
+  background: var(--victorian-paper);
+  color: var(--victorian-ink);
+}
+
+.btn-white:hover,
+.btn-white:focus {
+  border-color: var(--victorian-ink);
+  background: var(--victorian-ink);
+  color: var(--white-color);
+}
+
+.title::before {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  margin: 0 auto 10px;
+  border: 1px solid var(--victorian-gold);
+  transform: rotate(45deg);
+}
+
+.about,
+.projects {
+  position: relative;
+}
+
+.about::before,
+.about::after,
+.projects::before,
+.projects::after {
+  content: "";
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-color: rgba(154, 121, 71, 0.42);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.about::before,
+.projects::before {
+  top: 44px;
+  left: max(22px, calc((100vw - 1280px) / 2));
+  border-width: 1px 0 0 1px;
+}
+
+.about::after,
+.projects::after {
+  right: max(22px, calc((100vw - 1280px) / 2));
+  bottom: 34px;
+  border-width: 0 1px 1px 0;
+}
+
+.section-block {
+  position: relative;
+  margin-top: 64px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(154, 121, 71, 0.3);
+}
+
+.section-block::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--victorian-gold);
+  background: var(--victorian-paper);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.evidence-card::before,
+.skill-card::before,
+.project-card::before,
+.pdf-link-card::before {
+  width: 32px;
+  height: 32px;
+  border-top: 1px solid rgba(154, 121, 71, 0.58);
+  border-left: 1px solid rgba(154, 121, 71, 0.58);
+  background: none;
+  clip-path: none;
+}
+
+.evidence-card::after,
+.skill-card::after,
+.project-card::after,
+.pdf-link-card::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 12px;
+  height: 12px;
+  border: 1px solid rgba(154, 121, 71, 0.48);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.evidence-card h3::after,
+.evidence-card h4::after,
+.pdf-link-card h4::after,
+.project-card h4::after {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 1px;
+  margin-top: 8px;
+  background: var(--victorian-gold);
+  opacity: 0.72;
+}
+
+.mindmap-center {
+  border: 3px double var(--victorian-gold);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--white-color) 58%, var(--victorian-paper));
+}
+
+.mindmap-node {
+  border-top: 3px solid var(--tertiary-accent);
+}
+
+.mindmap-mini {
+  position: relative;
+}
+
+.mindmap-mini::before,
+.mindmap-mini::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--victorian-gold);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.mindmap-mini::before {
+  left: 7px;
+}
+
+.mindmap-mini::after {
+  right: 7px;
+}
+
+.footer-row::before {
+  content: "";
+  width: 54px;
+  height: 8px;
+  margin-bottom: 14px;
+  border-top: 1px solid var(--victorian-gold);
+  border-bottom: 1px solid rgba(154, 121, 71, 0.55);
+}
+
+@media (max-width: 700px) {
+  .about::before,
+  .projects::before {
+    top: 24px;
+    left: 12px;
+  }
+
+  .about::after,
+  .projects::after {
+    right: 12px;
+    bottom: 20px;
+  }
+
+  .about::before,
+  .about::after,
+  .projects::before,
+  .projects::after {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+.hobbies-intro {
+  max-width: 760px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.hobby-collection {
+  margin-top: 52px;
+}
+
+.hobby-collection-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  margin-bottom: 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(154, 121, 71, 0.35);
+}
+
+.hobby-collection-heading h2 {
+  margin: 0;
+}
+
+.hobby-collection-kicker {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--secondary-accent);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hobby-collection-tip {
+  color: var(--gray-text-color);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.hobby-card {
+  position: relative;
+  grid-column: span 2;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 14px;
+  overflow: hidden;
+  border: 1px solid var(--victorian-border);
+  border-radius: 4px;
+  background: linear-gradient(145deg, rgba(255, 252, 242, 0.98), rgba(239, 231, 212, 0.96));
+  color: var(--victorian-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.hobby-card:nth-last-child(2) {
+  grid-column: 2 / span 2;
+}
+
+.hobby-card:last-child {
+  grid-column: 4 / span 2;
+}
+
+.hobby-card::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(154, 121, 71, 0.26);
+  pointer-events: none;
+}
+
+.hobby-card:hover,
+.hobby-card[aria-expanded="true"] {
+  border-color: var(--secondary-accent);
+  box-shadow: 0 14px 28px var(--shadow-strong);
+  transform: translateY(-3px);
+}
+
+.hobby-card:focus-visible {
+  outline: 2px solid var(--secondary-accent);
+  outline-offset: 3px;
+}
+
+.hobby-card-illustration {
+  display: flex;
+  min-height: 190px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  border: 1px solid rgba(154, 121, 71, 0.26);
+  background:
+    radial-gradient(circle, rgba(223, 207, 170, 0.42), transparent 68%),
+    var(--victorian-paper);
+}
+
+.hobby-card-illustration img {
+  width: min(100%, 210px);
+  height: 170px;
+  object-fit: contain;
+}
+
+.hobby-card-title {
+  color: var(--victorian-ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+.hobby-card-subtitle {
+  margin-top: 3px;
+  color: var(--supportive-text-color);
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+}
+
+.hobby-card-action {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  color: var(--secondary-accent);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hobby-card-action::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: currentColor;
+}
+
+.hobby-detail-shell {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  scroll-margin-top: 110px;
+}
+
+.hobby-detail-placeholder {
+  padding: 28px;
+  border: 1px solid var(--victorian-border);
+  background: var(--victorian-paper);
+  color: var(--supportive-text-color);
+  font-style: italic;
+  text-align: center;
+}
+
+.hobby-detail-panel {
+  padding: 40px;
+}
+
+.hobby-detail-panel h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.hobby-detail-media img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.hobby-detail-media iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.hobby-detail-media img.hobby-engraving {
+  object-fit: contain;
+  padding: 20px;
+  background: var(--victorian-paper);
+}
+
+.hobby-detail-close {
+  z-index: 1;
+}
+
+.hobby-common-thread {
+  max-width: 840px;
+  margin: 72px auto 0;
+  padding: 32px 0;
+  border-top: 1px solid rgba(154, 121, 71, 0.35);
+  text-align: center;
+}
+
+.hobby-common-thread h2 {
+  margin-bottom: 14px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+}
+
+.hobby-common-thread p {
+  color: var(--supportive-text-color);
+  line-height: 1.8;
+}
+
+.hobby-common-thread .hobby-detail-tags {
+  justify-content: center;
+}
+
+.awards-page .evidence-card::after {
+  top: 12px;
+  right: 16px;
+  left: 50%;
+  width: 52px;
+  height: 52px;
+  border: 0;
+  background: url("../img/awards/laurel-medal.svg") center / contain no-repeat;
+  opacity: 0.95;
+  transform: translateX(-50%);
+}
+
+.projects.hobbies-page {
+  padding-top: 118px;
+  padding-bottom: 48px;
+}
+
+.hobbies-page .title {
+  margin-bottom: 16px;
+}
+
+.hobbies-intro {
+  margin-bottom: 20px;
+  line-height: 1.55;
+}
+
+.hobby-collection {
+  margin-top: 28px;
+}
+
+.hobby-collection-heading {
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+}
+
+.hobby-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hobby-card,
+.hobby-card:nth-last-child(2),
+.hobby-card:last-child {
+  grid-column: auto;
+}
+
+.hobby-card {
+  min-height: 0;
+  padding: 10px;
+  animation: hobbyCardReveal 0.55s cubic-bezier(0.2, 0.7, 0.25, 1) backwards;
+}
+
+.hobby-card:nth-child(2) {
+  animation-delay: 70ms;
+}
+
+.hobby-card:nth-child(3) {
+  animation-delay: 140ms;
+}
+
+.hobby-card:nth-child(4) {
+  animation-delay: 210ms;
+}
+
+.hobby-card:nth-child(5) {
+  animation-delay: 280ms;
+}
+
+.hobby-card-illustration {
+  min-height: 136px;
+  margin-bottom: 8px;
+}
+
+.hobby-card-illustration img {
+  height: 124px;
+  transition: transform 0.28s ease;
+}
+
+.hobby-card:hover .hobby-card-illustration img,
+.hobby-card:focus-visible .hobby-card-illustration img {
+  transform: scale(1.07) rotate(-2deg);
+}
+
+.hobby-card-title {
+  font-size: 1.42rem;
+  line-height: 1.05;
+}
+
+.hobby-card-subtitle {
+  font-size: 0.78rem;
+}
+
+.hobby-card-action {
+  gap: 6px;
+  margin-top: 9px;
+  font-size: 0.84rem;
+}
+
+.hobby-card-action::before {
+  width: 14px;
+}
+
+.hobby-detail-dialog {
+  width: min(1000px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 18px;
+  overflow: auto;
+  border: 1px solid var(--victorian-gold);
+  outline: 1px solid rgba(154, 121, 71, 0.4);
+  outline-offset: -6px;
+  background:
+    radial-gradient(circle at 50% 0, rgba(223, 207, 170, 0.3), transparent 55%),
+    var(--victorian-paper);
+  color: var(--victorian-ink);
+  box-shadow: 0 24px 80px rgba(27, 33, 27, 0.35);
+}
+
+.hobby-detail-dialog[open] {
+  animation: hobbyNoteReveal 0.28s cubic-bezier(0.2, 0.7, 0.25, 1) both;
+}
+
+.hobby-detail-dialog::backdrop {
+  background: rgba(22, 30, 25, 0.68);
+  animation: hobbyBackdropReveal 0.2s ease both;
+  backdrop-filter: blur(3px);
+}
+
+.hobby-detail-panel,
+.hobby-detail-panel.is-visible {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+  gap: 28px;
+  padding: 24px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  animation: none;
+}
+
+.hobby-detail-panel[hidden] {
+  display: none;
+}
+
+.hobby-detail-panel h2 {
+  color: var(--victorian-ink);
+}
+
+.hobby-detail-media img {
+  border-radius: 2px;
+}
+
+.hobby-detail-close {
+  border-color: var(--victorian-border);
+  background: var(--victorian-paper);
+  color: var(--victorian-ink);
+}
+
+.hobby-common-thread {
+  margin-top: 36px;
+  padding-top: 24px;
+}
+
+@keyframes hobbyCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hobbyNoteReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes hobbyBackdropReveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hobby-card,
+  .hobby-detail-dialog[open],
+  .hobby-detail-dialog::backdrop,
+  .hobby-card-illustration img {
+    animation: none;
+    transition: none;
+  }
+
+  .hobby-card:hover,
+  .hobby-card[aria-expanded="true"],
+  .hobby-card:hover .hobby-card-illustration img,
+  .hobby-card:focus-visible .hobby-card-illustration img {
+    transform: none;
   }
 }

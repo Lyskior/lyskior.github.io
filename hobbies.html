@@ -3,439 +3,366 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
   <title>Hobbies | Jayden Kim</title>
 
-  <link rel="stylesheet" href="css/main.css" />
-  <link rel="stylesheet" href="css/media.css" />
-
-  <!-- AOS -->
+  <link rel="stylesheet" href="css/main.css?v=4" />
+  <link rel="stylesheet" href="css/media.css?v=3" />
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
   />
-
-  <!-- Font Awesome -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-  />
 </head>
 
 <body>
+  <header class="header">
+    <div class="container container-lg">
+      <div class="header-nav">
+        <a href="index.html" class="logo">J.Kim</a>
 
-<!-- HEADER -->
-<header class="header">
-  <div class="container container-lg">
-    <div class="header-nav">
-      <a href="index.html" class="logo">J.Kim</a>
-
-      <nav class="nav">
-        <ul class="nav-list">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="blender.html" class="nav-link">Blender</a></li>
-          <li><a href="vex.html" class="nav-link">VEX</a></li>
-          <li><a href="virtual.html" class="nav-link">Project</a></li>
-          <li><a href="awards.html" class="nav-link">Awards</a></li>
-          <li>
-            <a href="hobbies.html" class="nav-link active">Hobbies</a>
-          </li>
-        </ul>
-      </nav>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="blender.html" class="nav-link">Blender</a></li>
+            <li><a href="vex.html" class="nav-link">VEX</a></li>
+            <li><a href="virtual.html" class="nav-link">Project</a></li>
+            <li><a href="awards.html" class="nav-link">Awards</a></li>
+            <li><a href="hobbies.html" class="nav-link active">Hobbies</a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
-  </div>
-</header>
+  </header>
 
-<!-- HOBBIES PAGE -->
-<main class="projects hobbies-page">
-  <div class="container container-lg">
-
-    <div class="projects-title" data-aos="fade-up">
-      <h1 class="title">Hobbies</h1>
-
-      <p class="page-text hobbies-intro">
-        Drag the bubbles to rearrange the map. Click a hobby icon to
-        open its story and media.
-      </p>
-    </div>
-
-    <!-- INTERACTIVE MIND MAP -->
-    <section
-      class="hobby-mindmap-section"
-      data-aos="fade-up"
-      aria-label="Interactive hobbies mind map"
-    >
-      <div class="mindmap-toolbar">
-        <p class="mindmap-instructions">
-          Desktop: drag any bubble. Mobile: tap a hobby to open it.
+  <main class="projects hobbies-page">
+    <div class="container container-lg">
+      <div class="projects-title" data-aos="fade-up">
+        <h1 class="title">Hobbies</h1>
+        <p class="page-text hobbies-intro">
+          A few pursuits beyond the workshop, each with its own mix of
+          focus, practice, and creative expression.
         </p>
-
-        <button
-          class="btn btn-white mindmap-reset"
-          id="mindmapReset"
-          type="button"
-        >
-          Reset map
-        </button>
       </div>
 
-      <div class="mindmap-viewport">
-        <div class="mindmap-wrapper" id="hobbyMindmap">
+      <section class="hobby-collection" aria-labelledby="hobbyCollectionTitle">
+        <div class="hobby-collection-heading">
+          <div>
+            <span class="hobby-collection-kicker">Leisure &amp; curiosity</span>
+            <h2 class="section-subtitle" id="hobbyCollectionTitle">
+              A Cabinet of Curiosities
+            </h2>
+          </div>
+          <p class="hobby-collection-tip">
+            Select an illustrated card to open its field note.
+          </p>
+        </div>
 
-          <!-- Lines move automatically with the nodes -->
-          <svg
-            class="mindmap-lines"
-            id="mindmapLines"
-            aria-hidden="true"
-          >
-            <line data-target="fpv"></line>
-            <line data-target="guitar"></line>
-            <line data-target="gaming"></line>
-            <line data-target="focus"></line>
-            <line data-target="practice"></line>
-            <line data-target="creativity"></line>
-          </svg>
-
-          <!-- CENTER -->
+        <div class="hobby-grid">
           <button
-            class="mindmap-center mindmap-draggable"
-            id="mindmapCenter"
+            class="hobby-card"
             type="button"
-            data-node-id="center"
-            data-panel="overview"
-            aria-controls="panel-overview"
-          >
-            <h2>Hobbies</h2>
-            <span>Click for overview</span>
-          </button>
-
-          <!-- FPV -->
-          <button
-            class="mindmap-node mindmap-draggable node-fpv"
-            type="button"
-            data-node-id="fpv"
-            data-panel="fpv"
+            data-hobby-trigger
+            data-hobby-target="fpv"
             aria-controls="panel-fpv"
+            aria-expanded="false"
           >
-            <i class="fa-solid fa-plane-up" aria-hidden="true"></i>
-            <h3>FPV Drones</h3>
+            <span class="hobby-card-illustration">
+              <img src="img/hobbies/drone.svg" alt="" />
+            </span>
+            <span class="hobby-card-title">FPV Drones</span>
+            <span class="hobby-card-subtitle">Flight &amp; precision</span>
+            <span class="hobby-card-action">Open field note</span>
           </button>
 
-          <!-- GUITAR -->
           <button
-            class="mindmap-node mindmap-draggable node-guitar"
+            class="hobby-card"
             type="button"
-            data-node-id="guitar"
-            data-panel="guitar"
+            data-hobby-trigger
+            data-hobby-target="guitar"
             aria-controls="panel-guitar"
+            aria-expanded="false"
           >
-            <i class="fa-solid fa-guitar" aria-hidden="true"></i>
-            <h3>Electric Guitar</h3>
+            <span class="hobby-card-illustration">
+              <img src="img/hobbies/guitar.svg" alt="" />
+            </span>
+            <span class="hobby-card-title">Electric Guitar</span>
+            <span class="hobby-card-subtitle">Tone &amp; expression</span>
+            <span class="hobby-card-action">Open field note</span>
           </button>
 
-          <!-- GAMING -->
           <button
-            class="mindmap-node mindmap-draggable node-gaming"
+            class="hobby-card"
             type="button"
-            data-node-id="gaming"
-            data-panel="gaming"
+            data-hobby-trigger
+            data-hobby-target="gaming"
             aria-controls="panel-gaming"
+            aria-expanded="false"
           >
-            <i class="fa-solid fa-gamepad" aria-hidden="true"></i>
-            <h3>Video Games</h3>
-          </button>
-
-          <!-- SMALL TOPIC NODES -->
-          <button
-            class="mindmap-mini mindmap-draggable mini-1"
-            type="button"
-            data-node-id="focus"
-            data-panel="overview"
-          >
-            Focus
+            <span class="hobby-card-illustration">
+              <img src="img/hobbies/games.svg" alt="" />
+            </span>
+            <span class="hobby-card-title">Video Games</span>
+            <span class="hobby-card-subtitle">Strategy &amp; play</span>
+            <span class="hobby-card-action">Open field note</span>
           </button>
 
           <button
-            class="mindmap-mini mindmap-draggable mini-2"
+            class="hobby-card"
             type="button"
-            data-node-id="practice"
-            data-panel="overview"
+            data-hobby-trigger
+            data-hobby-target="swimming"
+            aria-controls="panel-swimming"
+            aria-expanded="false"
           >
-            Practice
+            <span class="hobby-card-illustration">
+              <img src="img/hobbies/swimming.svg" alt="" />
+            </span>
+            <span class="hobby-card-title">Swimming</span>
+            <span class="hobby-card-subtitle">Endurance &amp; flow</span>
+            <span class="hobby-card-action">Open field note</span>
           </button>
 
           <button
-            class="mindmap-mini mindmap-draggable mini-3"
+            class="hobby-card"
             type="button"
-            data-node-id="creativity"
-            data-panel="overview"
+            data-hobby-trigger
+            data-hobby-target="drums"
+            aria-controls="panel-drums"
+            aria-expanded="false"
           >
-            Creativity
+            <span class="hobby-card-illustration">
+              <img src="img/hobbies/drums.svg" alt="" />
+            </span>
+            <span class="hobby-card-title">Drums</span>
+            <span class="hobby-card-subtitle">Rhythm &amp; energy</span>
+            <span class="hobby-card-action">Open field note</span>
           </button>
-
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- CLICK-OPEN DETAILS -->
-    <section
-      class="hobby-detail-shell"
-      id="hobbyDetails"
-      aria-live="polite"
-    >
-      <div
-        class="hobby-detail-placeholder"
-        id="hobbyPlaceholder"
+      <dialog
+        class="hobby-detail-dialog"
+        id="hobbyDetails"
+        aria-label="Hobby field note"
       >
-        Select an icon in the mind map to explore a hobby.
-      </div>
 
-      <!-- OVERVIEW -->
-      <article
-        class="hobby-detail-panel"
-        id="panel-overview"
-        data-panel-id="overview"
-        hidden
-      >
-        <button
-          class="hobby-detail-close"
-          type="button"
-          aria-label="Close hobby details"
-        >
-          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-        </button>
-
-        <div class="hobby-detail-copy">
-          <span class="hobby-detail-kicker">
-            The connection
-          </span>
-
-          <h2>What They Have in Common</h2>
-
-          <p>
-            These hobbies look different, but they all combine control
-            and creativity. FPV drones demand precision and reaction,
-            guitar depends on rhythm and expression, and games reward
-            strategy and adaptation. Together, they give me ways to
-            focus, experiment, improve, and enjoy the process of
-            getting better.
-          </p>
-
-          <div class="hobby-detail-tags">
-            <span>Focus</span>
-            <span>Practice</span>
-            <span>Creativity</span>
-            <span>Adaptation</span>
+        <article class="hobby-detail-panel" id="panel-fpv" data-panel-id="fpv" hidden>
+          <button
+            class="hobby-detail-close"
+            type="button"
+            data-close-hobby
+            aria-label="Close FPV drone details"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <div class="hobby-detail-copy">
+            <span class="hobby-detail-kicker">Technical + instinctive</span>
+            <h2 id="hobby-note-fpv">FPV Drones</h2>
+            <p>
+              FPV drones combine control, reaction time, hardware,
+              camera systems, and spatial awareness. I like how flying
+              feels both technical and instinctive: every movement
+              requires precision, but smooth flying eventually becomes
+              almost automatic.
+            </p>
+            <div class="hobby-detail-tags">
+              <span>Control</span>
+              <span>Reaction time</span>
+              <span>Hardware</span>
+              <span>Spatial awareness</span>
+            </div>
           </div>
-        </div>
-
-        <div class="hobby-detail-media">
-          <img
-            src="img/hobbies/gaming.jpg"
-            alt="A collection representing Jayden's hobbies"
-          />
-
-          <p class="media-caption">
-            Different activities, connected by the same drive to
-            improve.
-          </p>
-        </div>
-      </article>
-
-      <!-- FPV DETAILS -->
-      <article
-        class="hobby-detail-panel"
-        id="panel-fpv"
-        data-panel-id="fpv"
-        hidden
-      >
-        <button
-          class="hobby-detail-close"
-          type="button"
-          aria-label="Close FPV drone details"
-        >
-          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-        </button>
-
-        <div class="hobby-detail-copy">
-          <span class="hobby-detail-kicker">
-            Technical + instinctive
-          </span>
-
-          <h2>FPV Drones</h2>
-
-          <p>
-            FPV drones combine control, reaction time, hardware,
-            camera systems, and spatial awareness. I like how flying
-            feels both technical and instinctive: every movement
-            requires precision, but smooth flying eventually becomes
-            almost automatic.
-          </p>
-
-          <div class="hobby-detail-tags">
-            <span>Control</span>
-            <span>Reaction time</span>
-            <span>Hardware</span>
-            <span>Spatial awareness</span>
+          <div class="hobby-detail-media">
+            <iframe
+              src="https://drive.google.com/file/d/1AOvFb600KwpUHva-i96gOXZUdW71kkH6/preview"
+              title="FPV drone flight footage"
+              allow="autoplay; fullscreen"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+            <p class="media-caption">
+              Building control through flying, practice, and hardware.
+            </p>
           </div>
-        </div>
+        </article>
 
-        <div class="hobby-detail-media">
-          <iframe
-            src="https://drive.google.com/file/d/1AOvFb600KwpUHva-i96gOXZUdW71kkH6/preview"
-            title="FPV drone flight footage"
-            allow="autoplay; fullscreen"
-            allowfullscreen
-            loading="lazy"
-            style="
-              width: 100%;
-              aspect-ratio: 16 / 9;
-              display: block;
-              border: 0;
-              border-radius: 16px;
-            "
-          ></iframe>
-
-          <p class="media-caption">
-            Building control through flying, practice, and hardware.
-          </p>
-        </div>
-      </article>
-
-      <!-- GUITAR DETAILS -->
-      <article
-        class="hobby-detail-panel"
-        id="panel-guitar"
-        data-panel-id="guitar"
-        hidden
-      >
-        <button
-          class="hobby-detail-close"
-          type="button"
-          aria-label="Close electric guitar details"
-        >
-          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-        </button>
-
-        <div class="hobby-detail-copy">
-          <span class="hobby-detail-kicker">
-            Rhythm + expression
-          </span>
-
-          <h2>Electric Guitar</h2>
-
-          <p>
-            Guitar gives me a creative outlet away from school and
-            technical projects. It teaches rhythm, patience, tone,
-            and the satisfaction of slow improvement. Small changes
-            in timing and touch can completely change how a song
-            feels.
-          </p>
-
-          <div class="hobby-detail-tags">
-            <span>Rhythm</span>
-            <span>Patience</span>
-            <span>Tone</span>
-            <span>Expression</span>
+        <article class="hobby-detail-panel" id="panel-guitar" data-panel-id="guitar" hidden>
+          <button
+            class="hobby-detail-close"
+            type="button"
+            data-close-hobby
+            aria-label="Close electric guitar details"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <div class="hobby-detail-copy">
+            <span class="hobby-detail-kicker">Rhythm + expression</span>
+            <h2 id="hobby-note-guitar">Electric Guitar</h2>
+            <p>
+              Guitar gives me a creative outlet away from school and
+              technical projects. It teaches rhythm, patience, tone,
+              and the satisfaction of slow improvement. Small changes
+              in timing and touch can completely change how a song feels.
+            </p>
+            <div class="hobby-detail-tags">
+              <span>Rhythm</span>
+              <span>Patience</span>
+              <span>Tone</span>
+              <span>Expression</span>
+            </div>
           </div>
-        </div>
-
-        <div class="hobby-detail-media">
-          <iframe
-            src="https://drive.google.com/file/d/1tQ5bQSnuPM_6Uub5uIXHKRaSkcyf3D4A/preview"
-            title="Electric guitar media"
-            allow="autoplay; fullscreen"
-            allowfullscreen
-            loading="lazy"
-            style="
-              width: 100%;
-              aspect-ratio: 16 / 9;
-              display: block;
-              border: 0;
-              border-radius: 16px;
-            "
-          ></iframe>
-
-          <p class="media-caption">
-            A creative outlet away from screens and schoolwork.
-          </p>
-        </div>
-      </article>
-
-      <!-- GAMING DETAILS -->
-      <article
-        class="hobby-detail-panel"
-        id="panel-gaming"
-        data-panel-id="gaming"
-        hidden
-      >
-        <button
-          class="hobby-detail-close"
-          type="button"
-          aria-label="Close video game details"
-        >
-          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-        </button>
-
-        <div class="hobby-detail-copy">
-          <span class="hobby-detail-kicker">
-            Mechanics + decisions
-          </span>
-
-          <h2>Video Games</h2>
-
-          <p>
-            I enjoy games that involve mechanics, timing, teamwork,
-            and decision-making. They are a way to relax while still
-            thinking strategically, adapting to other players, and
-            learning from mistakes in real time.
-          </p>
-
-          <div class="hobby-detail-tags">
-            <span>Strategy</span>
-            <span>Timing</span>
-            <span>Teamwork</span>
-            <span>Adaptation</span>
+          <div class="hobby-detail-media">
+            <iframe
+              src="https://drive.google.com/file/d/1tQ5bQSnuPM_6Uub5uIXHKRaSkcyf3D4A/preview"
+              title="Electric guitar media"
+              allow="autoplay; fullscreen"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+            <p class="media-caption">
+              A creative outlet away from screens and schoolwork.
+            </p>
           </div>
+        </article>
+
+        <article class="hobby-detail-panel" id="panel-gaming" data-panel-id="gaming" hidden>
+          <button
+            class="hobby-detail-close"
+            type="button"
+            data-close-hobby
+            aria-label="Close video game details"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <div class="hobby-detail-copy">
+            <span class="hobby-detail-kicker">Mechanics + decisions</span>
+            <h2 id="hobby-note-gaming">Video Games</h2>
+            <p>
+              I enjoy games that involve mechanics, timing, teamwork,
+              and decision-making. They are a way to relax while still
+              thinking strategically, adapting to other players, and
+              learning from mistakes in real time.
+            </p>
+            <div class="hobby-detail-tags">
+              <span>Strategy</span>
+              <span>Timing</span>
+              <span>Teamwork</span>
+              <span>Adaptation</span>
+            </div>
+          </div>
+          <div class="hobby-detail-media">
+            <img src="img/hobbies/gaming.jpg" alt="Gaming PC build" loading="lazy" />
+            <p class="media-caption">
+              Strategy, timing, and mechanics in action.
+            </p>
+          </div>
+        </article>
+
+        <article class="hobby-detail-panel" id="panel-swimming" data-panel-id="swimming" hidden>
+          <button
+            class="hobby-detail-close"
+            type="button"
+            data-close-hobby
+            aria-label="Close swimming details"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <div class="hobby-detail-copy">
+            <span class="hobby-detail-kicker">Endurance + flow</span>
+            <h2 id="hobby-note-swimming">Swimming</h2>
+            <p>
+              Swimming offers a steady way to build endurance and focus.
+              The rhythm of each lap and the small adjustments in technique
+              make it a satisfying balance of calm repetition and continual
+              improvement.
+            </p>
+            <div class="hobby-detail-tags">
+              <span>Endurance</span>
+              <span>Technique</span>
+              <span>Rhythm</span>
+              <span>Focus</span>
+            </div>
+          </div>
+          <div class="hobby-detail-media">
+            <img class="hobby-engraving" src="img/hobbies/swimming.svg" alt="" />
+            <p class="media-caption">
+              Practice shaped by rhythm, technique, and persistence.
+            </p>
+          </div>
+        </article>
+
+        <article class="hobby-detail-panel" id="panel-drums" data-panel-id="drums" hidden>
+          <button
+            class="hobby-detail-close"
+            type="button"
+            data-close-hobby
+            aria-label="Close drums details"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <div class="hobby-detail-copy">
+            <span class="hobby-detail-kicker">Rhythm + energy</span>
+            <h2 id="hobby-note-drums">Drums</h2>
+            <p>
+              Drumming brings rhythm and energy into my creative life.
+              Practicing patterns develops timing, coordination, and
+              careful listening while keeping a steady beat.
+            </p>
+            <div class="hobby-detail-tags">
+              <span>Rhythm</span>
+              <span>Timing</span>
+              <span>Coordination</span>
+              <span>Listening</span>
+            </div>
+          </div>
+          <div class="hobby-detail-media">
+            <img class="hobby-engraving" src="img/hobbies/drums.svg" alt="" />
+            <p class="media-caption">
+              Keeping time through practice, coordination, and attentive listening.
+            </p>
+          </div>
+        </article>
+      </dialog>
+
+      <section class="hobby-common-thread" aria-labelledby="commonThreadTitle">
+        <span class="hobby-detail-kicker">The connection</span>
+        <h2 id="commonThreadTitle">What They Have in Common</h2>
+        <p>
+          These hobbies look different, but they all combine control and
+          creativity. FPV drones demand precision and reaction, music depends
+          on rhythm and expression, swimming rewards steady practice, and games
+          call for strategy and adaptation. Together, they give me ways to
+          focus, experiment, improve, and enjoy the process of getting better.
+        </p>
+        <div class="hobby-detail-tags">
+          <span>Focus</span>
+          <span>Practice</span>
+          <span>Creativity</span>
+          <span>Adaptation</span>
         </div>
-
-        <div class="hobby-detail-media">
-          <img
-            src="img/hobbies/gaming.jpg"
-            alt="Gaming setup or gameplay"
-          />
-
-          <p class="media-caption">
-            Strategy, timing, and mechanics in action.
-          </p>
-        </div>
-      </article>
-    </section>
-
-  </div>
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-row">
-      <p>&copy; 2026 Jayden Kim</p>
+        <p class="media-caption">
+          Different activities, connected by the same drive to improve.
+        </p>
+      </section>
     </div>
-  </div>
-</footer>
+  </main>
 
-<!-- SCRIPTS -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-<script type="module" src="js/main.js"></script>
-<script type="module" src="js/hobbies.js"></script>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-row">
+        <p>&copy; 2026 Jayden Kim</p>
+      </div>
+    </div>
+  </footer>
 
-<script>
-  AOS.init({
-    duration: 800,
-    once: true,
-    offset: 80
-  });
-</script>
-
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/hobbies.js?v=4"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 80
+    });
+  </script>
 </body>
 </html>
