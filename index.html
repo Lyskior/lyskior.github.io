@@ -69,11 +69,34 @@
       </div>
 
     </div>
+
+    <div class="hero-orbit" aria-hidden="true">
+      <svg viewBox="0 0 800 800" role="presentation">
+        <circle cx="400" cy="400" r="365" />
+        <circle cx="400" cy="400" r="330" />
+        <path d="M400 18v42m0 680v42M18 400h42m680 0h42" />
+        <circle class="hero-orbit-point" cx="400" cy="35" r="5" />
+        <circle class="hero-orbit-point" cx="765" cy="400" r="4" />
+      </svg>
+    </div>
+
   </div>
+
+  <a class="hero-scroll-cue" href="#about">
+    <span>Scroll to explore</span>
+    <span class="hero-scroll-line" aria-hidden="true"></span>
+  </a>
 </section>
 
 <!-- ABOUT -->
-<section class="about">
+<div class="motion-strip" aria-hidden="true">
+  <div class="motion-strip-track">
+    <span>Design with intent</span><i>✳</i><span>Build with curiosity</span><i>✳</i><span>Test, learn, repeat</span><i>✳</i>
+    <span>Design with intent</span><i>✳</i><span>Build with curiosity</span><i>✳</i><span>Test, learn, repeat</span><i>✳</i>
+  </div>
+</div>
+
+<section id="about" class="about">
   <div class="container">
 
     <div class="about-title">
@@ -133,39 +156,63 @@
 
     <div class="evidence-grid" style="margin-top: 40px;">
       <div class="evidence-card">
-        <h3>Blender</h3>
-        <p>
-          3D modeling, rendering, and creative design work developed through
-          personal practice and leadership in my school Blender club.
-        </p>
-        <a href="blender.html" class="btn">View Page</a>
+        <figure class="evidence-card-visual">
+          <img src="img/blender/thumb2.jpg" alt="A 3D-modeled stone well in a grassy landscape" loading="lazy" />
+          <figcaption>01 <span>3D / BLENDER</span></figcaption>
+        </figure>
+        <div class="evidence-card-copy">
+          <h3>Blender</h3>
+          <p>
+            3D modeling, rendering, and creative design work developed through
+            personal practice and leadership in my school Blender club.
+          </p>
+          <a href="blender.html" class="btn">View Page</a>
+        </div>
       </div>
 
       <div class="evidence-card">
-        <h3>VEX Robotics</h3>
-        <p>
-          A three-year progression in robotics involving design, iteration,
-          teamwork, engineering decisions, and technical growth.
-        </p>
-        <a href="vex.html" class="btn">View Page</a>
+        <figure class="evidence-card-visual">
+          <img src="img/vex/thumb1.jpg" alt="A VEX robot competing on a robotics field" loading="lazy" />
+          <figcaption>02 <span>ROBOTICS / VEX</span></figcaption>
+        </figure>
+        <div class="evidence-card-copy">
+          <h3>VEX Robotics</h3>
+          <p>
+            A three-year progression in robotics involving design, iteration,
+            teamwork, engineering decisions, and technical growth.
+          </p>
+          <a href="vex.html" class="btn">View Page</a>
+        </div>
       </div>
 
       <div class="evidence-card">
-        <h3>Projects</h3>
-        <p>
-          Selected technical and creative projects that combine coding,
-          engineering, design, and problem-solving.
-        </p>
-        <a href="virtual.html" class="btn">View Page</a>
+        <figure class="evidence-card-visual">
+          <img src="img/virtual/virtual2.jpg" alt="The virtual campus tour showing an interactive school lobby" loading="lazy" />
+          <figcaption>03 <span>INTERACTIVE / WEB</span></figcaption>
+        </figure>
+        <div class="evidence-card-copy">
+          <h3>Projects</h3>
+          <p>
+            Selected technical and creative projects that combine coding,
+            engineering, design, and problem-solving.
+          </p>
+          <a href="virtual.html" class="btn">View Page</a>
+        </div>
       </div>
 
       <div class="evidence-card">
-        <h3>Awards</h3>
-        <p>
-          Recognition for work in robotics, leadership, academics, and
-          community involvement across multiple areas.
-        </p>
-        <a href="awards.html" class="btn">View Page</a>
+        <figure class="evidence-card-visual evidence-card-visual-award">
+          <img src="img/awards/laurel-medal.svg" alt="" loading="lazy" />
+          <figcaption>04 <span>RECOGNITION / AWARDS</span></figcaption>
+        </figure>
+        <div class="evidence-card-copy">
+          <h3>Awards</h3>
+          <p>
+            Recognition for work in robotics, leadership, academics, and
+            community involvement across multiple areas.
+          </p>
+          <a href="awards.html" class="btn">View Page</a>
+        </div>
       </div>
     </div>
 
